@@ -1,6 +1,6 @@
 In both (sci-docs and law-docs) the content is published by a *collection's authority*, like a [scientific journal](https://en.wikipedia.org/wiki/Scientific_journal) or a [government gazette](https://en.wikipedia.org/wiki/Government_gazette). 
 
-The journal (as authority of a sci-doc) with its author, they do the choice of the sic-doc's license. 
+The journal, as authority of the collection where a  sci-doc will be submmited, express some license's constraints or alternatives; the author, do the final choice of the sic-doc's license. 
 
 The  legal system (country's explicit or inferred "general law-doc license") with authority of a law-doc,  makes the choice of law-doc's license. The  legislator (the law-doc author) not make any choice about law-doc license.
 
