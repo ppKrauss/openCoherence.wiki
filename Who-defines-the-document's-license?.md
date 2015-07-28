@@ -1,4 +1,4 @@
-In both (sci-docs and law-docs) the content is published by a * collection's authority*, like a [scientific journal](https://en.wikipedia.org/wiki/Scientific_journal) or a [government gazette](https://en.wikipedia.org/wiki/Government_gazette). 
+In both (sci-docs and law-docs) the content is published by a *collection's authority*, like a [scientific journal](https://en.wikipedia.org/wiki/Scientific_journal) or a [government gazette](https://en.wikipedia.org/wiki/Government_gazette). 
 
 The journal (as authority of a sci-doc) with its author, they do the choice of the sic-doc's license. 
 
